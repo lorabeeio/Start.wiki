@@ -16,3 +16,9 @@ Installeren:
 
 problems encountered:
 * het installeren van het board zorgt ervoor dat de examples niet mee geinstalleerd worden
+
+Biebs voor de sodaq lorabee:
+https://github.com/SodaqMoja/Sodaq_SHT2x
+https://github.com/SodaqMoja/Sodaq_RN2483
+https://github.com/SodaqMoja/Sodaq_BMP085
+
