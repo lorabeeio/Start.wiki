@@ -3,7 +3,7 @@ This is information on the NetBlocks Lora node
 
 It uses a ST microcontroller and semtech LORA tranciever. To program code inside the microcontroller you can use the USB/DFU mode, or the small ARM SWD connector. 
 
-For DFU use [DFU Util](http://dfu-util.sourceforge.net/index.html)
+For [DFU](https://en.wikipedia.org/wiki/Device_Firmware_Update) use [DFU Util](http://dfu-util.sourceforge.net/index.html). You also need to install the USB driver (can be done via the Zadig GUI, Download here: http://zadig.akeo.ie/). You need to connect the `BOOT0` PIN to `3V` before plugging in the USB connector in your PC to startup in DFU mode.
 
 Any development board with a STLINK interface can be used as a debug adaptor. To make a conversion cable, please see this link: [SWD Jtag adapter]( https://www.alexwhittemore.com/st-linkv2-swd-jtag-adapter/)
 
