@@ -1,3 +1,8 @@
+Voor het maken van een applicatie kun je je lora device connecten naar een lorawan. KPN heeft een landelijk dekkende betaalde, maar the things network biedt een gratis mogelijkheid aan (leden bieden hun gateways ter gebruik aan). Om dit te gebruiken zie:
+https://staging.thethingsnetwork.org/wiki/Backend/Connect/Application
+
+Het is belangrijk een network key in te stellen (die is voor het hele things netwerk hetzelfde) en een application key. 
+
 
 # General settings instructions
 
