@@ -1,0 +1,15 @@
+Logboek Sodaq Lorabee starter kit
+
+bevat:
+* Autonomo
+* microchipRN2483 lora module
+* TPH sensor
+* grove shield
+* batterij en zonnepaneeltje
+
+Website:
+http://support.sodaq.com/autonomo (voor getting started)
+
+Installeren:
+* Arduino 1.6.7 (van de daily build)
+* Board support 
