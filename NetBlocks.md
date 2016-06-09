@@ -9,3 +9,7 @@ Any development board with a STLINK interface can be used as a debug adaptor. To
 Source code is found here: [NetBlocks github](https://github.com/NetBlocks/XRange)
 
 Schematic: [Schematic](http://www.netblocks.eu/wp/wp-content/uploads/2015/02/XRange_v1_2.pdf)
+
+I used the EmBlocks software for compiling and debugging
+
+Export the project from MBED as a Nucleo L152 board: https://developer.mbed.org/platforms/ST-Nucleo-L152RE/
