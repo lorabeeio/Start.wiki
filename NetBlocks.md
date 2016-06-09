@@ -6,3 +6,6 @@ small ARM SWD connector.
 
 Any development board with a STLINK interface can be used as a debug adaptor. To make a conversion cable, please see this link: [SWD Jtag adapter]( https://www.alexwhittemore.com/st-linkv2-swd-jtag-adapter/)
 
+Source code is found here: [NetBlocks github](https://github.com/NetBlocks/XRange)
+
+Schematic: [Schematic](http://www.netblocks.eu/wp/wp-content/uploads/2015/02/XRange_v1_2.pdf)
