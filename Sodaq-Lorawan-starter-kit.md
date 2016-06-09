@@ -13,3 +13,6 @@ http://support.sodaq.com/autonomo (voor getting started)
 Installeren:
 * Arduino 1.6.7 (van de daily build)
 * Board support 
+
+problems encountered:
+* het installeren van het board zorgt ervoor dat de examples niet mee geinstalleerd worden
