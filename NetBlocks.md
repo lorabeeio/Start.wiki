@@ -9,6 +9,9 @@ Alternatively, any development board with a STLINK interface can be used as a de
 
 Source code is found here: [NetBlocks github](https://github.com/NetBlocks/XRange)
 
+UPDATE: The "PING/PONG" demo worked as expected using two boards. Use a 3V3 serial cable, connected to the `USART2 TX` PIN, set at *19200bps,8,N,1* to see the debug messages.
+
+
 Schematic: [Schematic](http://www.netblocks.eu/wp/wp-content/uploads/2015/02/XRange_v1_2.pdf)
 
 Use the [Em::Blocks](http://www.emblocks.org/web/) software for compiling and debugging
