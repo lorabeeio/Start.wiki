@@ -1,8 +1,9 @@
 This is information on the NetBlocks Lora node
 [Netblocks homepage]( https://www.netblocks.eu/)
 
-Is uses a ST microcontroller. To program code inside the microcontroller you can use the USB/DFU mode, or the 
-small ARM SWD connector. 
+It uses a ST microcontroller and semtech LORA tranciever. To program code inside the microcontroller you can use the USB/DFU mode, or the small ARM SWD connector. 
+
+For DFU use [DFU Util](http://dfu-util.sourceforge.net/index.html)
 
 Any development board with a STLINK interface can be used as a debug adaptor. To make a conversion cable, please see this link: [SWD Jtag adapter]( https://www.alexwhittemore.com/st-linkv2-swd-jtag-adapter/)
 
