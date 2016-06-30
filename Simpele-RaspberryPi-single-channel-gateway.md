@@ -15,6 +15,20 @@ Met de Single channel gateway is mogelijk om packets van nodes,  te forwarden na
 3.	€5,39 868 Mhz antenne SMA: http://www.hoperf.nl/Webwinkel-Product-24476807/868-MHz-antenne-SMA-knik.html
 4.	Totaal incl btw +/- € 70,-
 
+Aansluiten hardware:
+voor de pinning van de pi zie: https://www.raspberrypi.org/documentation/usage/gpio-plus-and-raspi2/
+voor de benodigde pinning van de RFM95W: 
+
+RFM95W - Raspberry PI
+3.3V - 3.3V (header pin #1) 
+GND - GND (pin #6) 
+MISO - MISO (pin #21) 
+MOSI - MOSI (pin #19) 
+SCK - CLK (pin #23) 
+NSS - GPIO6 (pin #22) 
+DIO0 - GPIO7 (pin #7) 
+RST - GPIO0 (pin #11)
+
 ## Installatie en configuratie Raspbian
 * Download en unzip https://downloads.raspberrypi.org/raspbian_lite_latest 
 * Installeer het imageop de sd card (zie https://www.raspberrypi.org/documentation/installation/installing-images/)
